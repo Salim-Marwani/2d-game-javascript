@@ -50,7 +50,7 @@ p {
 #gameArea {
     width: 420px;
     height: calc(100vh - 180px);
-    background: url("assets/background.png") center/cover no-repeat;
+    background: url("assets/background.jpg") center/cover no-repeat;
     border: 3px solid #2f2f2f;
     border-radius: 14px;
     position: relative;
